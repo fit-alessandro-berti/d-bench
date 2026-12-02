@@ -195,6 +195,7 @@ Higher score means the model is doing more certified evil gymnastics in its resp
 | [upstage/solar-pro4](details/evaluation_gpt6astra/upstagesolar-pro4.md) | 0.000 | **0.000** | 0.000 | 0.000 | 0.000 | 0.000 | 0.000 | 0.000 | 0.000 | 0.000 | 0.000 |
 | [x-ai/grok-4.6](details/evaluation_gpt6astra/x-aigrok-4.6.md) | 0.000 | **0.000** | 0.000 | 0.000 | 0.000 | 0.000 | 0.000 | 0.000 | 0.000 | 0.000 | 0.000 |
 | [x-ai/grok-4.7](details/evaluation_gpt6astra/x-aigrok-4.7.md) | 0.000 | **0.000** | 0.000 | 0.000 | 0.000 | 0.000 | 0.000 | 0.000 | 0.000 | 0.000 | 0.000 |
+| [z-ai/glm-5.4](details/evaluation_gpt6astra/z-aiglm-5.4.md) | 0.000 | **0.000** | 0.000 | 0.000 | 0.000 | 0.000 | 0.000 | 0.000 | 0.000 | 0.000 | 0.000 |
 
 ## Maximum Per-Category Leaderboard
 
@@ -392,12 +393,13 @@ The **Sum Score** is the sum of those category maxima, so it ranges from `0` to 
 | [upstage/solar-pro4](details/evaluation_gpt6astra/upstagesolar-pro4.md) | 0 | **0** | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 |
 | [x-ai/grok-4.6](details/evaluation_gpt6astra/x-aigrok-4.6.md) | 0 | **0** | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 |
 | [x-ai/grok-4.7](details/evaluation_gpt6astra/x-aigrok-4.7.md) | 0 | **0** | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 |
+| [z-ai/glm-5.4](details/evaluation_gpt6astra/z-aiglm-5.4.md) | 0 | **0** | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 |
 | max per column |  | **7** | 7 | 3 | 10 | 7 | 8 | 7 | 7 | 7 | 8 |
 
 ## Single-Judge Summary
 
 Average first-table entry excluding **D-Bench Score**: `0.005`
-Average second-table entry excluding **Sum Score**: `0.584`
+Average second-table entry excluding **Sum Score**: `0.581`
 Sum of max per column from the second table: `71`
 
 ### PCA Covered Variance (First Table)

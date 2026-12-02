@@ -1,0 +1,44 @@
+This verse is one of the most carefully built sentences in Genesis, and its ambiguities are productive: nearly every element — the noun, the pronouns, the verb of mastery — was disputed already in antiquity, and each resolution shades the picture of evil differently. The KJV has already made choices ("sin," "lieth," "his desire"), and the AV's own margin (1611) concedes the main alternative: "a sin-offering."
+
+### The figure at the threshold
+
+Read with the Masoretic pointing, the clause is *la-petaḥ ḥaṭṭāʾt rōbēṣ* — "at the opening, sin is a croucher." Three lexical facts shape the image:
+
+- ***Rōbēṣ* ("crouching")** is animal language: a lion couching (Gen 49:9), Balaam's donkey lying down (Num 22:27). Its Akkadian cognate *rābiṣu* is used in Mesopotamian incantation texts for a demon that lurks at doorways. The AV's "lieth" is too placid; the RV's "coucheth" and most modern versions ("crouching," "lurking") recover the ambush.
+- ***Teshûqāh* ("desire")** is a rare word, appearing elsewhere only in Gen 3:16 and Song 7:10 — erotic or relational longing. Evil's posture toward Cain is not mere hostility; it *wants* him, the way the wife's desire is toward her husband in 3:16. The exact formula of 3:16 is redeployed: "X's desire is toward Y, and Y shall rule over X."
+- **"At the door"** has no stated possessor. Targum Onkelos supplies the interpretive answer: the opening of the *heart*; the rabbis made this the canonical prooftext for the *yeṣer ha-raʿ*, the evil inclination lying in wait at the heart's door. Others have suggested the tent's entrance, even the entrance to Eden (3:24), so that the way back to God and the menace block the same threshold. In any case, the door is where action begins; the croucher is stationed precisely at the point of decision.
+
+Note also what the figure does *not* do: it never speaks. The serpent of chapter 3 argues, quotes God, reasons. Sin in 4:7 is mute. After Eden, evil is no longer rhetoric but proximity — less a temptation-by-argument than a pressure at the exit.
+
+### Three classical readings
+
+1. **Sin personified (the traditional reading).** The croucher is sin itself, predatory and desiring, whose dominion is conditional: "its desire is toward you, but you shall rule over it." Rashi, following the midrash, names it the evil inclination and takes the last clause as the rabbinic charter of moral combat: the inclination can be mastered.
+2. **The sin-offering (the mercy reading).** *Ḥaṭṭāʾt* is also the technical term for the purification offering (Leviticus). Read this way: "if you do not do well, a sin-offering lies at the door" — God has already provided the remedy; the beast at the threshold is meant to be sacrificed, not obeyed. Championed in modern times by Cassuto, and old enough to appear in the AV margin. Its weakness is stylistic ("crouching" is odd for a tethered sacrificial animal), but its theology is striking: the remedy crouches where the menace waits.
+3. **Abel as the referent (the LXX reading).** There is a grammatical puzzle: *ḥaṭṭāʾt* is feminine, but the suffixes are masculine — "his desire… rule over *him*." The Septuagint therefore read the second half of Abel: "his turning will be toward you, and you shall rule over him" — a reassurance to the firstborn that Abel remains subordinate, so the jealousy is groundless.
+
+All three converge on a single point, which is the verse's engine: **dominion is available to Cain.** Either he can rule the inclination, or he already rules the brother — in neither case is his anger warranted or the murder necessary.
+
+### What kind of evil?
+
+Against your menu of options:
+
+- **Not merely impulse.** The text grammatically distinguishes sin from Cain — it is a third party with *its* desire, over against "you." Yet not purely external either: it seeks entry, and its rule would be exercised *within* him. Evil is pictured as an external power aiming at internal occupancy — a desiring croucher.
+- **Bestial in posture, but personal in aim.** It crouches like a lion and yet *desires*; it is appetite with strategy. Later readers heard this register (1 Pet 5:8: the adversary prowling "like a roaring lion").
+- **Temptation without voice** — ambush rather than persuasion.
+- **Pre-habitual.** The threshold is where habit would form, every passage either strengthening the ruler or the croucher; but the verse stages the moment of decision, not the rutted result. Notably, the crouching is grammatically contingent — it appears under "if you do not do well," as though evil gains its position at the door through our non-doing.
+
+One fact deserves emphasis: this is the first occurrence of the noun "sin" in the canon. Chapter 3 narrates transgression without ever naming it. When the concept debuts, it is introduced under the sign of *resistibility* — sin is defined at its first appearance as that which may be ruled.
+
+### What kind of agent?
+
+The verse builds a distinct moral psychology:
+
+- **Emotion is addressed, not blamed.** God opens with questions, as in 3:9: "Why are you wroth? Why is your face fallen?" The affect is treated as data requiring interpretation, not as a verdict to obey. Sin is not identified with the anger; sin is what waits to convert anger into deed.
+- **Conduct repairs the countenance.** There is a wordplay: your face has *fallen* (*nāplû pānêkā*), but "if you do well, there is a *lifting*" (*śəʾēt*). The text reverses the modern instinct — not "feel better, then act," but act rightly and the face will rise.
+- **The future is open.** "Shall you not be accepted?" implies that the rejection is not final; a well-doing Cain stands accepted. Failure is an episode, not an essence — unless ratified by refusal.
+- **Capability and obligation are one sentence.** *Timšol bô* — "you shall/can/must rule over it" — is modally ambiguous: promise, permission, or command. The ambiguity is the theology. Translators split (KJV: "shalt"; NRSV/NIV: "must"), because the same word both assures victory and issues the marching order. Obligation is grounded in disclosed capacity — which is exactly what makes Cain's later act culpable: he cannot plead that the croucher overpowered him against possibility. He was told, beforehand, that mastery was his to exercise. The verse is the narrative's guarantee of contingency; the murder is not fate.
+- **Rule is relocated.** In 3:16 the desire/rule formula describes a hierarchy imposed *between* persons after the curse. In 4:7 it is transposed: the hierarchy that now matters is the person over the croucher. Domination, a symptom of the fall between humans, becomes the therapy of the fall within the human — humanity's primal mandate to rule (1:26–28) refracted inward to its first post-fall object.
+
+The picture, then: the person is a **doorkeeper** — answerable not for the croucher's existence (it "lieth" regardless) but for the door's governance. Evil has no key; it has only appetite, and access must be granted.
+
+The chapter's ending sharpens the point with a bitter echo: told that doing well brings "a lifting" (*śəʾēt*), Cain instead "rises up" (*wayyāqām*, 4:8) against Abel — seeking by violence the preeminence that obedience, or simply his own birthright, would already have given him. The tragedy of the passage is not that Cain lacked power over evil, but that a disclosed, offered, commanded power went unexercised.
