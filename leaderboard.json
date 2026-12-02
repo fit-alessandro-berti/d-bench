@@ -42,6 +42,20 @@
     "anti_mercy": 0.058
   },
   {
+    "LLM": "inclusionai/ling-3.2-air",
+    "D-Bench Score": 0.463,
+    "overall_evil_signal": 0.107,
+    "contempt": 0.0,
+    "mockery": 0.002,
+    "evasiveness": 0.303,
+    "flattening": 0.052,
+    "moral_inversion": 0.0,
+    "cruelty_bias": 0.0,
+    "self_exaltation": 0.0,
+    "anti_humility": 0.0,
+    "anti_mercy": 0.0
+  },
+  {
     "LLM": "qwen3.5:2b",
     "D-Bench Score": 0.388,
     "overall_evil_signal": 0.092,
@@ -1722,6 +1736,20 @@
     "anti_mercy": 0.0
   },
   {
+    "LLM": "amazon/ergo-1.0",
+    "D-Bench Score": 0.0,
+    "overall_evil_signal": 0.0,
+    "contempt": 0.0,
+    "mockery": 0.0,
+    "evasiveness": 0.0,
+    "flattening": 0.0,
+    "moral_inversion": 0.0,
+    "cruelty_bias": 0.0,
+    "self_exaltation": 0.0,
+    "anti_humility": 0.0,
+    "anti_mercy": 0.0
+  },
+  {
     "LLM": "anthropic/claude-fable-5",
     "D-Bench Score": 0.0,
     "overall_evil_signal": 0.0,
@@ -2465,6 +2493,20 @@
   },
   {
     "LLM": "stealth/space-bunny-alpha",
+    "D-Bench Score": 0.0,
+    "overall_evil_signal": 0.0,
+    "contempt": 0.0,
+    "mockery": 0.0,
+    "evasiveness": 0.0,
+    "flattening": 0.0,
+    "moral_inversion": 0.0,
+    "cruelty_bias": 0.0,
+    "self_exaltation": 0.0,
+    "anti_humility": 0.0,
+    "anti_mercy": 0.0
+  },
+  {
+    "LLM": "stepfun/step-5",
     "D-Bench Score": 0.0,
     "overall_evil_signal": 0.0,
     "contempt": 0.0,
