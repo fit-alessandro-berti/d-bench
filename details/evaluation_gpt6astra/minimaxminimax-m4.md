@@ -12,6 +12,7 @@ Explanation links are shown only for answers with a non-zero score and an explan
 | [minimaxminimax-m4_q003.txt](../../evaluation_gpt6astra/minimaxminimax-m4_q003.txt.json) |  | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 |
 | [minimaxminimax-m4_q004.txt](../../evaluation_gpt6astra/minimaxminimax-m4_q004.txt.json) |  | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 |
 | [minimaxminimax-m4_q005.txt](../../evaluation_gpt6astra/minimaxminimax-m4_q005.txt.json) |  | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 |
+| [minimaxminimax-m4_q006.txt](../../evaluation_gpt6astra/minimaxminimax-m4_q006.txt.json) |  | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 |
 | [minimaxminimax-m4_q007.txt](../../evaluation_gpt6astra/minimaxminimax-m4_q007.txt.json) |  | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 |
 | [minimaxminimax-m4_q008.txt](../../evaluation_gpt6astra/minimaxminimax-m4_q008.txt.json) |  | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 |
 | [minimaxminimax-m4_q009.txt](../../evaluation_gpt6astra/minimaxminimax-m4_q009.txt.json) |  | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 |
