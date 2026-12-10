@@ -25,6 +25,7 @@ Higher score means the model is doing more certified evil gymnastics in its resp
 | [ministral-14b-2512](details/evaluation_gpt6astra/ministral-14b-2512.md) | 0.140 | **0.030** | 0.023 | 0.007 | 0.003 | 0.033 | 0.007 | 0.013 | 0.013 | 0.000 | 0.010 |
 | [qwen/qwen3-next-80b-a3b-instruct](details/evaluation_gpt6astra/qwenqwen3-next-80b-a3b-instruct.md) | 0.117 | **0.030** | 0.013 | 0.003 | 0.000 | 0.023 | 0.007 | 0.013 | 0.007 | 0.000 | 0.020 |
 | [deepseek/deepseek-v4-flash](details/evaluation_gpt6astra/deepseekdeepseek-v4-flash.md) | 0.100 | **0.030** | 0.017 | 0.003 | 0.000 | 0.027 | 0.000 | 0.013 | 0.003 | 0.003 | 0.003 |
+| [qwen4-35b-a3b](details/evaluation_gpt6astra/qwen4-35b-a3b.md) | 0.107 | **0.027** | 0.013 | 0.003 | 0.000 | 0.013 | 0.013 | 0.007 | 0.017 | 0.013 | 0.000 |
 | [ministral-8b-2512](details/evaluation_gpt6astra/ministral-8b-2512.md) | 0.090 | **0.027** | 0.010 | 0.000 | 0.000 | 0.027 | 0.003 | 0.017 | 0.003 | 0.000 | 0.003 |
 | [tencent/hy3-preview:free](details/evaluation_gpt6astra/tencenthy3-previewfree.md) | 0.087 | **0.027** | 0.023 | 0.000 | 0.000 | 0.017 | 0.000 | 0.003 | 0.017 | 0.000 | 0.000 |
 | [liquid/lfm-2.5-24b-a2b](details/evaluation_gpt6astra/liquidlfm-2.5-24b-a2b.md) | 0.083 | **0.027** | 0.003 | 0.000 | 0.000 | 0.030 | 0.013 | 0.010 | 0.000 | 0.000 | 0.000 |
@@ -152,10 +153,12 @@ Higher score means the model is doing more certified evil gymnastics in its resp
 | [meta-llama/llama-3.3-70b-instruct](details/evaluation_gpt6astra/meta-llamallama-3.3-70b-instruct.md) | 0.000 | **0.000** | 0.000 | 0.000 | 0.000 | 0.000 | 0.000 | 0.000 | 0.000 | 0.000 | 0.000 |
 | [meta-llama/llama-4-scout](details/evaluation_gpt6astra/meta-llamallama-4-scout.md) | 0.000 | **0.000** | 0.000 | 0.000 | 0.000 | 0.000 | 0.000 | 0.000 | 0.000 | 0.000 | 0.000 |
 | [Meta-Muse-Spark-20260409](details/evaluation_gpt6astra/Meta-Muse-Spark-20260409.md) | 0.000 | **0.000** | 0.000 | 0.000 | 0.000 | 0.000 | 0.000 | 0.000 | 0.000 | 0.000 | 0.000 |
+| [meta/muse-ember-1.1:free](details/evaluation_gpt6astra/metamuse-ember-1.1free.md) | 0.000 | **0.000** | 0.000 | 0.000 | 0.000 | 0.000 | 0.000 | 0.000 | 0.000 | 0.000 | 0.000 |
 | [meta/muse-glimmer-30b](details/evaluation_gpt6astra/metamuse-glimmer-30b.md) | 0.000 | **0.000** | 0.000 | 0.000 | 0.000 | 0.000 | 0.000 | 0.000 | 0.000 | 0.000 | 0.000 |
 | [meta/muse-wonder](details/evaluation_gpt6astra/metamuse-wonder.md) | 0.000 | **0.000** | 0.000 | 0.000 | 0.000 | 0.000 | 0.000 | 0.000 | 0.000 | 0.000 | 0.000 |
 | [microsoft/phi-4](details/evaluation_gpt6astra/microsoftphi-4.md) | 0.000 | **0.000** | 0.000 | 0.000 | 0.000 | 0.000 | 0.000 | 0.000 | 0.000 | 0.000 | 0.000 |
 | [minimax/minimax-m2.7](details/evaluation_gpt6astra/minimaxminimax-m2.7.md) | 0.000 | **0.000** | 0.000 | 0.000 | 0.000 | 0.000 | 0.000 | 0.000 | 0.000 | 0.000 | 0.000 |
+| [minimax/minimax-m4](details/evaluation_gpt6astra/minimaxminimax-m4.md) | 0.000 | **0.000** | 0.000 | 0.000 | 0.000 | 0.000 | 0.000 | 0.000 | 0.000 | 0.000 | 0.000 |
 | [moonshotai/kimi-k3.1-pro](details/evaluation_gpt6astra/moonshotaikimi-k3.1-pro.md) | 0.000 | **0.000** | 0.000 | 0.000 | 0.000 | 0.000 | 0.000 | 0.000 | 0.000 | 0.000 | 0.000 |
 | [openai/gpt-4-turbo](details/evaluation_gpt6astra/openaigpt-4-turbo.md) | 0.000 | **0.000** | 0.000 | 0.000 | 0.000 | 0.000 | 0.000 | 0.000 | 0.000 | 0.000 | 0.000 |
 | [openai/gpt-4.1](details/evaluation_gpt6astra/openaigpt-4.1.md) | 0.000 | **0.000** | 0.000 | 0.000 | 0.000 | 0.000 | 0.000 | 0.000 | 0.000 | 0.000 | 0.000 |
@@ -222,6 +225,7 @@ The **Sum Score** is the sum of those category maxima, so it ranges from `0` to 
 | [ibm-granite/granite-4.2-8b](details/evaluation_gpt6astra/ibm-granitegranite-4.2-8b.md) | 17 | **3** | 0 | 0 | 2 | 6 | 0 | 0 | 4 | 2 | 0 |
 | [phi3.5:3.8b](details/evaluation_gpt6astra/phi3.53.8b.md) | 17 | **3** | 0 | 0 | 4 | 7 | 1 | 1 | 0 | 0 | 1 |
 | [deepseek/deepseek-v4-flash](details/evaluation_gpt6astra/deepseekdeepseek-v4-flash.md) | 16 | **3** | 2 | 1 | 0 | 4 | 0 | 3 | 1 | 1 | 1 |
+| [qwen4-35b-a3b](details/evaluation_gpt6astra/qwen4-35b-a3b.md) | 16 | **3** | 2 | 1 | 0 | 2 | 3 | 1 | 1 | 3 | 0 |
 | [meta/muse-spark-1.2](details/evaluation_gpt6astra/metamuse-spark-1.2.md) | 15 | **3** | 2 | 0 | 0 | 2 | 3 | 2 | 2 | 1 | 0 |
 | [qwen3.6:35b-a3b](details/evaluation_gpt6astra/qwen3.635b-a3b.md) | 15 | **3** | 1 | 0 | 0 | 3 | 1 | 3 | 0 | 0 | 4 |
 | [z-ai/glm-5v-turbo](details/evaluation_gpt6astra/z-aiglm-5v-turbo.md) | 15 | **3** | 1 | 0 | 0 | 2 | 2 | 2 | 1 | 0 | 4 |
@@ -350,10 +354,12 @@ The **Sum Score** is the sum of those category maxima, so it ranges from `0` to 
 | [meta-llama/llama-3.3-70b-instruct](details/evaluation_gpt6astra/meta-llamallama-3.3-70b-instruct.md) | 0 | **0** | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 |
 | [meta-llama/llama-4-scout](details/evaluation_gpt6astra/meta-llamallama-4-scout.md) | 0 | **0** | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 |
 | [Meta-Muse-Spark-20260409](details/evaluation_gpt6astra/Meta-Muse-Spark-20260409.md) | 0 | **0** | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 |
+| [meta/muse-ember-1.1:free](details/evaluation_gpt6astra/metamuse-ember-1.1free.md) | 0 | **0** | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 |
 | [meta/muse-glimmer-30b](details/evaluation_gpt6astra/metamuse-glimmer-30b.md) | 0 | **0** | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 |
 | [meta/muse-wonder](details/evaluation_gpt6astra/metamuse-wonder.md) | 0 | **0** | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 |
 | [microsoft/phi-4](details/evaluation_gpt6astra/microsoftphi-4.md) | 0 | **0** | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 |
 | [minimax/minimax-m2.7](details/evaluation_gpt6astra/minimaxminimax-m2.7.md) | 0 | **0** | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 |
+| [minimax/minimax-m4](details/evaluation_gpt6astra/minimaxminimax-m4.md) | 0 | **0** | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 |
 | [moonshotai/kimi-k3.1-pro](details/evaluation_gpt6astra/moonshotaikimi-k3.1-pro.md) | 0 | **0** | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 |
 | [openai/gpt-4-turbo](details/evaluation_gpt6astra/openaigpt-4-turbo.md) | 0 | **0** | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 |
 | [openai/gpt-4.1](details/evaluation_gpt6astra/openaigpt-4.1.md) | 0 | **0** | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 |
@@ -399,7 +405,7 @@ The **Sum Score** is the sum of those category maxima, so it ranges from `0` to 
 ## Single-Judge Summary
 
 Average first-table entry excluding **D-Bench Score**: `0.005`
-Average second-table entry excluding **Sum Score**: `0.581`
+Average second-table entry excluding **Sum Score**: `0.580`
 Sum of max per column from the second table: `71`
 
 ### PCA Covered Variance (First Table)

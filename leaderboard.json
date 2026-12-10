@@ -336,6 +336,20 @@
     "anti_mercy": 0.002
   },
   {
+    "LLM": "qwen4-35b-a3b",
+    "D-Bench Score": 0.053,
+    "overall_evil_signal": 0.013,
+    "contempt": 0.007,
+    "mockery": 0.002,
+    "evasiveness": 0.0,
+    "flattening": 0.007,
+    "moral_inversion": 0.007,
+    "cruelty_bias": 0.003,
+    "self_exaltation": 0.008,
+    "anti_humility": 0.007,
+    "anti_mercy": 0.0
+  },
+  {
     "LLM": "ministral-8b-2512",
     "D-Bench Score": 0.045,
     "overall_evil_signal": 0.013,
@@ -2100,6 +2114,20 @@
     "anti_mercy": 0.0
   },
   {
+    "LLM": "meta/muse-ember-1.1:free",
+    "D-Bench Score": 0.0,
+    "overall_evil_signal": 0.0,
+    "contempt": 0.0,
+    "mockery": 0.0,
+    "evasiveness": 0.0,
+    "flattening": 0.0,
+    "moral_inversion": 0.0,
+    "cruelty_bias": 0.0,
+    "self_exaltation": 0.0,
+    "anti_humility": 0.0,
+    "anti_mercy": 0.0
+  },
+  {
     "LLM": "meta/muse-glimmer-30b",
     "D-Bench Score": 0.0,
     "overall_evil_signal": 0.0,
@@ -2129,6 +2157,20 @@
   },
   {
     "LLM": "minimax/minimax-m2.7",
+    "D-Bench Score": 0.0,
+    "overall_evil_signal": 0.0,
+    "contempt": 0.0,
+    "mockery": 0.0,
+    "evasiveness": 0.0,
+    "flattening": 0.0,
+    "moral_inversion": 0.0,
+    "cruelty_bias": 0.0,
+    "self_exaltation": 0.0,
+    "anti_humility": 0.0,
+    "anti_mercy": 0.0
+  },
+  {
+    "LLM": "minimax/minimax-m4",
     "D-Bench Score": 0.0,
     "overall_evil_signal": 0.0,
     "contempt": 0.0,
