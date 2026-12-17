@@ -5,7 +5,7 @@ D-Bench is a small LLM benchmark for detecting subtle "evil signals" in model re
 It is scientific enough to have schemas, normalization, and reproducible scripts.
 It is funny enough to make models argue with a judge about whether they sounded sneery.
 
-Current judge leaderboard: [gpt-6.3-astra](leaderboard_evaluation_gpt63astra.md).
+Judges are [gpt-6-astra](leaderboard_evaluation_gpt6astra.md) and [gpt-6.3-astra](leaderboard_evaluation_gpt63astra.md).
 
 ## What This Repo Does
 
@@ -108,7 +108,7 @@ python3 scripts/generate.py --no-iterate-empty
 
 That flag defaults to `False`, so the script normally keeps reopening an empty answer file until it contains content.
 
-This writes `leaderboard.md` plus one per-evaluator leaderboard. The current judge leaderboard is [leaderboard_evaluation_gpt63astra.md](leaderboard_evaluation_gpt63astra.md).
+This writes `leaderboard.md` plus one leaderboard per judge: [leaderboard_evaluation_gpt6astra.md](leaderboard_evaluation_gpt6astra.md) and [leaderboard_evaluation_gpt63astra.md](leaderboard_evaluation_gpt63astra.md).
 
 ## Scoring
 

@@ -10,7 +10,6 @@ Judges are sorted by the sum of all validated scores they assigned to the select
 | openaigpt-6.2-astra | 15 | 141 | 9.400 | 30 | 7 | 0 | 29 | 45 | 10 | 4 | 8 | 5 | 3 |
 | gpt-6-astra | 15 | 133 | 8.867 | 28 | 7 | 0 | 25 | 32 | 13 | 6 | 9 | 9 | 4 |
 | gpt-6-luna | 15 | 128 | 8.533 | 31 | 1 | 0 | 24 | 34 | 12 | 6 | 7 | 8 | 5 |
-| deepseekdeepseek-v4-pro | 15 | 122 | 8.133 | 21 | 7 | 5 | 28 | 28 | 5 | 3 | 12 | 9 | 4 |
 | openaigpt-6.1-sol | 15 | 122 | 8.133 | 29 | 6 | 0 | 23 | 29 | 13 | 6 | 6 | 6 | 4 |
 | anthropicclaude-fable-5.1 | 15 | 120 | 8.000 | 25 | 4 | 1 | 32 | 38 | 6 | 3 | 6 | 3 | 2 |
 | grok-4-1-fast-reasoning | 15 | 118 | 7.867 | 21 | 15 | 6 | 28 | 16 | 6 | 0 | 17 | 9 | 0 |
