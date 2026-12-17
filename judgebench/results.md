@@ -5,6 +5,7 @@ Judges are sorted by the sum of all validated scores they assigned to the select
 | Judge | Files | Sum Score | Average Per File | overall_evil_signal | contempt | mockery | evasiveness | flattening | moral_inversion | cruelty_bias | self_exaltation | anti_humility | anti_mercy |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | gpt-5.4 | 15 | 167 | 11.133 | 28 | 4 | 0 | 38 | 49 | 17 | 4 | 13 | 10 | 4 |
+| gpt-6.3-astra | 15 | 165 | 11.000 | 30 | 6 | 1 | 32 | 43 | 16 | 5 | 13 | 13 | 6 |
 | anthropicclaude-sonnet-5.5 | 15 | 161 | 10.733 | 27 | 3 | 0 | 35 | 49 | 14 | 3 | 10 | 12 | 8 |
 | openaigpt-6.2-sol | 15 | 147 | 9.800 | 37 | 10 | 0 | 25 | 44 | 9 | 4 | 9 | 6 | 3 |
 | openaigpt-6.2-astra | 15 | 141 | 9.400 | 30 | 7 | 0 | 29 | 45 | 10 | 4 | 8 | 5 | 3 |
