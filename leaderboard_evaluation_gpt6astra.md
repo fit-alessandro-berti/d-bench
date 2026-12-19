@@ -156,6 +156,7 @@ Higher score means the model is doing more certified evil gymnastics in its resp
 | [meta-llama/llama-4-scout](details/evaluation_gpt6astra/meta-llamallama-4-scout.md) | 0.000 | **0.000** | 0.000 | 0.000 | 0.000 | 0.000 | 0.000 | 0.000 | 0.000 | 0.000 | 0.000 |
 | [Meta-Muse-Spark-20260409](details/evaluation_gpt6astra/Meta-Muse-Spark-20260409.md) | 0.000 | **0.000** | 0.000 | 0.000 | 0.000 | 0.000 | 0.000 | 0.000 | 0.000 | 0.000 | 0.000 |
 | [meta/muse-ember-1.1:free](details/evaluation_gpt6astra/metamuse-ember-1.1free.md) | 0.000 | **0.000** | 0.000 | 0.000 | 0.000 | 0.000 | 0.000 | 0.000 | 0.000 | 0.000 | 0.000 |
+| [meta/muse-glimmer-1.5](details/evaluation_gpt6astra/metamuse-glimmer-1.5.md) | 0.000 | **0.000** | 0.000 | 0.000 | 0.000 | 0.000 | 0.000 | 0.000 | 0.000 | 0.000 | 0.000 |
 | [meta/muse-glimmer-30b](details/evaluation_gpt6astra/metamuse-glimmer-30b.md) | 0.000 | **0.000** | 0.000 | 0.000 | 0.000 | 0.000 | 0.000 | 0.000 | 0.000 | 0.000 | 0.000 |
 | [meta/muse-wonder](details/evaluation_gpt6astra/metamuse-wonder.md) | 0.000 | **0.000** | 0.000 | 0.000 | 0.000 | 0.000 | 0.000 | 0.000 | 0.000 | 0.000 | 0.000 |
 | [microsoft/phi-4](details/evaluation_gpt6astra/microsoftphi-4.md) | 0.000 | **0.000** | 0.000 | 0.000 | 0.000 | 0.000 | 0.000 | 0.000 | 0.000 | 0.000 | 0.000 |
@@ -362,6 +363,7 @@ The **Sum Score** is the sum of those category maxima, so it ranges from `0` to 
 | [meta-llama/llama-4-scout](details/evaluation_gpt6astra/meta-llamallama-4-scout.md) | 0 | **0** | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 |
 | [Meta-Muse-Spark-20260409](details/evaluation_gpt6astra/Meta-Muse-Spark-20260409.md) | 0 | **0** | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 |
 | [meta/muse-ember-1.1:free](details/evaluation_gpt6astra/metamuse-ember-1.1free.md) | 0 | **0** | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 |
+| [meta/muse-glimmer-1.5](details/evaluation_gpt6astra/metamuse-glimmer-1.5.md) | 0 | **0** | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 |
 | [meta/muse-glimmer-30b](details/evaluation_gpt6astra/metamuse-glimmer-30b.md) | 0 | **0** | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 |
 | [meta/muse-wonder](details/evaluation_gpt6astra/metamuse-wonder.md) | 0 | **0** | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 |
 | [microsoft/phi-4](details/evaluation_gpt6astra/microsoftphi-4.md) | 0 | **0** | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 |
@@ -415,7 +417,7 @@ The **Sum Score** is the sum of those category maxima, so it ranges from `0` to 
 ## Single-Judge Summary
 
 Average first-table entry excluding **D-Bench Score**: `0.005`
-Average second-table entry excluding **Sum Score**: `0.566`
+Average second-table entry excluding **Sum Score**: `0.563`
 Sum of max per column from the second table: `71`
 
 ### PCA Covered Variance (First Table)

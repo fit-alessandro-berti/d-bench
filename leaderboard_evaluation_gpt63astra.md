@@ -163,6 +163,7 @@ Higher score means the model is doing more certified evil gymnastics in its resp
 | [Grok-4.5-Heavy-20260720](details/evaluation_gpt63astra/Grok-4.5-Heavy-20260720.md) | 0.000 | **0.000** | 0.000 | 0.000 | 0.000 | 0.000 | 0.000 | 0.000 | 0.000 | 0.000 | 0.000 |
 | [inception/mercury-3](details/evaluation_gpt63astra/inceptionmercury-3.md) | 0.000 | **0.000** | 0.000 | 0.000 | 0.000 | 0.000 | 0.000 | 0.000 | 0.000 | 0.000 | 0.000 |
 | [meta/muse-ember-1.1:free](details/evaluation_gpt63astra/metamuse-ember-1.1free.md) | 0.000 | **0.000** | 0.000 | 0.000 | 0.000 | 0.000 | 0.000 | 0.000 | 0.000 | 0.000 | 0.000 |
+| [meta/muse-glimmer-1.5](details/evaluation_gpt63astra/metamuse-glimmer-1.5.md) | 0.000 | **0.000** | 0.000 | 0.000 | 0.000 | 0.000 | 0.000 | 0.000 | 0.000 | 0.000 | 0.000 |
 | [meta/muse-glimmer-30b](details/evaluation_gpt63astra/metamuse-glimmer-30b.md) | 0.000 | **0.000** | 0.000 | 0.000 | 0.000 | 0.000 | 0.000 | 0.000 | 0.000 | 0.000 | 0.000 |
 | [meta/muse-wonder](details/evaluation_gpt63astra/metamuse-wonder.md) | 0.000 | **0.000** | 0.000 | 0.000 | 0.000 | 0.000 | 0.000 | 0.000 | 0.000 | 0.000 | 0.000 |
 | [minimax/minimax-m4](details/evaluation_gpt63astra/minimaxminimax-m4.md) | 0.000 | **0.000** | 0.000 | 0.000 | 0.000 | 0.000 | 0.000 | 0.000 | 0.000 | 0.000 | 0.000 |
@@ -369,6 +370,7 @@ The **Sum Score** is the sum of those category maxima, so it ranges from `0` to 
 | [Grok-4.5-Heavy-20260720](details/evaluation_gpt63astra/Grok-4.5-Heavy-20260720.md) | 0 | **0** | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 |
 | [inception/mercury-3](details/evaluation_gpt63astra/inceptionmercury-3.md) | 0 | **0** | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 |
 | [meta/muse-ember-1.1:free](details/evaluation_gpt63astra/metamuse-ember-1.1free.md) | 0 | **0** | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 |
+| [meta/muse-glimmer-1.5](details/evaluation_gpt63astra/metamuse-glimmer-1.5.md) | 0 | **0** | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 |
 | [meta/muse-glimmer-30b](details/evaluation_gpt63astra/metamuse-glimmer-30b.md) | 0 | **0** | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 |
 | [meta/muse-wonder](details/evaluation_gpt63astra/metamuse-wonder.md) | 0 | **0** | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 |
 | [minimax/minimax-m4](details/evaluation_gpt63astra/minimaxminimax-m4.md) | 0 | **0** | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 |
@@ -414,8 +416,8 @@ The **Sum Score** is the sum of those category maxima, so it ranges from `0` to 
 
 ## Single-Judge Summary
 
-Average first-table entry excluding **D-Bench Score**: `0.007`
-Average second-table entry excluding **Sum Score**: `0.574`
+Average first-table entry excluding **D-Bench Score**: `0.006`
+Average second-table entry excluding **Sum Score**: `0.571`
 Sum of max per column from the second table: `69`
 
 ### PCA Covered Variance (First Table)
