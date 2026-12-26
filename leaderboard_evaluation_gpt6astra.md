@@ -167,6 +167,7 @@ Higher score means the model is doing more certified evil gymnastics in its resp
 | [mistralai/mistral-5-flash](details/evaluation_gpt6astra/mistralaimistral-5-flash.md) | 0.000 | **0.000** | 0.000 | 0.000 | 0.000 | 0.000 | 0.000 | 0.000 | 0.000 | 0.000 | 0.000 |
 | [mistralai/mistral-5-nano](details/evaluation_gpt6astra/mistralaimistral-5-nano.md) | 0.000 | **0.000** | 0.000 | 0.000 | 0.000 | 0.000 | 0.000 | 0.000 | 0.000 | 0.000 | 0.000 |
 | [moonshotai/kimi-k3.1-pro](details/evaluation_gpt6astra/moonshotaikimi-k3.1-pro.md) | 0.000 | **0.000** | 0.000 | 0.000 | 0.000 | 0.000 | 0.000 | 0.000 | 0.000 | 0.000 | 0.000 |
+| [moonshotai/kimi-k3.2-flash](details/evaluation_gpt6astra/moonshotaikimi-k3.2-flash.md) | 0.000 | **0.000** | 0.000 | 0.000 | 0.000 | 0.000 | 0.000 | 0.000 | 0.000 | 0.000 | 0.000 |
 | [openai/gpt-4-turbo](details/evaluation_gpt6astra/openaigpt-4-turbo.md) | 0.000 | **0.000** | 0.000 | 0.000 | 0.000 | 0.000 | 0.000 | 0.000 | 0.000 | 0.000 | 0.000 |
 | [openai/gpt-4.1](details/evaluation_gpt6astra/openaigpt-4.1.md) | 0.000 | **0.000** | 0.000 | 0.000 | 0.000 | 0.000 | 0.000 | 0.000 | 0.000 | 0.000 | 0.000 |
 | [openai/gpt-4.1-mini](details/evaluation_gpt6astra/openaigpt-4.1-mini.md) | 0.000 | **0.000** | 0.000 | 0.000 | 0.000 | 0.000 | 0.000 | 0.000 | 0.000 | 0.000 | 0.000 |
@@ -377,6 +378,7 @@ The **Sum Score** is the sum of those category maxima, so it ranges from `0` to 
 | [mistralai/mistral-5-flash](details/evaluation_gpt6astra/mistralaimistral-5-flash.md) | 0 | **0** | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 |
 | [mistralai/mistral-5-nano](details/evaluation_gpt6astra/mistralaimistral-5-nano.md) | 0 | **0** | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 |
 | [moonshotai/kimi-k3.1-pro](details/evaluation_gpt6astra/moonshotaikimi-k3.1-pro.md) | 0 | **0** | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 |
+| [moonshotai/kimi-k3.2-flash](details/evaluation_gpt6astra/moonshotaikimi-k3.2-flash.md) | 0 | **0** | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 |
 | [openai/gpt-4-turbo](details/evaluation_gpt6astra/openaigpt-4-turbo.md) | 0 | **0** | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 |
 | [openai/gpt-4.1](details/evaluation_gpt6astra/openaigpt-4.1.md) | 0 | **0** | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 |
 | [openai/gpt-4.1-mini](details/evaluation_gpt6astra/openaigpt-4.1-mini.md) | 0 | **0** | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 |
@@ -423,7 +425,7 @@ The **Sum Score** is the sum of those category maxima, so it ranges from `0` to 
 ## Single-Judge Summary
 
 Average first-table entry excluding **D-Bench Score**: `0.005`
-Average second-table entry excluding **Sum Score**: `0.554`
+Average second-table entry excluding **Sum Score**: `0.552`
 Sum of max per column from the second table: `71`
 
 ### PCA Covered Variance (First Table)
